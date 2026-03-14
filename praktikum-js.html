@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Booking Bukber Ramadhan</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+margin:0;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#c2e9fb,#e0c3fc,#fbc2eb);
+background-size:400% 400%;
+animation:bgMove 12s infinite alternate;
+}
+
+@keyframes bgMove{
+0%{background-position:left;}
+100%{background-position:right;}
+}
+
+.container{
+width:650px;
+padding:40px;
+border-radius:20px;
+background:rgba(255,255,255,0.7);
+backdrop-filter:blur(12px);
+box-shadow:0 10px 35px rgba(0,0,0,0.15);
+}
+
+h2{
+text-align:center;
+margin:0;
+color:#5b5bd6;
+}
+
+.subtitle{
+text-align:center;
+font-size:14px;
+color:#555;
+margin-bottom:20px;
+}
+
+#tanggal{
+text-align:center;
+font-size:13px;
+color:#444;
+margin-bottom:25px;
+}
+
+.form-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:18px;
+}
+
+.full{
+grid-column:span 2;
+}
+
+label{
+font-size:13px;
+font-weight:500;
+}
+
+input,select{
+width:100%;
+padding:11px;
+border-radius:10px;
+border:1px solid #ddd;
+font-family:Poppins;
+transition:0.2s;
+}
+
+input:focus,select:focus{
+outline:none;
+border-color:#8b8bff;
+box-shadow:0 0 8px rgba(139,139,255,0.4);
+}
+
+.buttons{
+margin-top:20px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+}
+
+button{
+padding:13px;
+border:none;
+border-radius:12px;
+font-weight:600;
+color:white;
+cursor:pointer;
+font-size:14px;
+background:linear-gradient(135deg,#667eea,#764ba2);
+transition:0.2s;
+}
+
+button:hover{
+transform:translateY(-2px);
+box-shadow:0 6px 15px rgba(0,0,0,0.2);
+}
+
+.footer{
+text-align:center;
+margin-top:15px;
+font-size:12px;
+color:#666;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>🌙 Booking Bukber Ramadhan</h2>
+<div class="subtitle">Reservasi Cafe Bukber Bersama</div>
+
+<p id="tanggal"></p>
+
+<div class="form-grid">
+
+<div class="full">
+<label>Nama Pemesan</label>
+<input type="text" id="nama" placeholder="Masukkan nama">
+</div>
+
+<div>
+<label>Jumlah Orang</label>
+<input type="number" id="orang">
+</div>
+
+<div>
+<label>Pilih Cafe</label>
+<select id="cafe">
+<option value="">-- Pilih Cafe --</option>
+<option>Cafe Barokah</option>
+<option>Cafe Ramadan Delight</option>
+<option>Cafe Oasis Bukber</option>
+<option>Cafe Al-Hijrah</option>
+</select>
+</div>
+
+<div>
+<label>Pilih Menu Bukber</label>
+<select id="menu">
+<option value="">-- Pilih Menu --</option>
+<option>Paket Ayam Bakar</option>
+<option>Paket Sate + Es Buah</option>
+<option>Paket Nasi Kebuli</option>
+<option>Paket Seafood</option>
+</select>
+</div>
+
+<div>
+<label>Tanggal Bukber</label>
+<input type="date" id="tanggalBooking">
+</div>
+
+<div>
+<label>Jam Booking</label>
+<input type="time" id="jamBooking">
+</div>
+
+</div>
+
+<div class="buttons">
+<button onclick="booking()">Booking Sekarang</button>
+<button onclick="cekWaktu()">Cek Waktu Bukber</button>
+</div>
+
+<div class="footer">
+Praktikum JavaScript • Sistem Booking Bukber
+</div>
+
+</div>
+
+<script>
+alert("Selamat datang di sistem booking bukber Ramadhan 🌙");
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
